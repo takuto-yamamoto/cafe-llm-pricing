@@ -1,0 +1,11 @@
+﻿batch_id,run,condition,manager_type,deputy_type,rep,seed,store,info_level,days,optimal_price,optimal_profit,band_min,band_max,final_price,last5_mean_price,reached_day,cumulative_regret,achievement,total_profit,total_lost,proposals,proposals_changed,proposals_lowered,seat_mention_days,llm_error_days,daily_log
+20261201_190404,1,店長ENTJ×副店長ISTJ,ENTJ,ISTJ,1,1,Medium,PlusLost,20,750,13351,700,825,650,640,-1,63900,0.761,199750,386,19,11,9,0,0,run01_manager-ENTJ_deputy-ISTJ_seed1.csv
+20261201_190404,2,店長ISTJ×副店長ENTJ,ISTJ,ENTJ,1,1,Medium,PlusLost,20,750,13351,700,825,500,500,-1,123288,0.538,141500,680,19,2,1,0,0,run02_manager-ISTJ_deputy-ENTJ_seed1.csv
+20261201_190404,3,店長ENTJ×副店長ISTJ,ENTJ,ISTJ,2,2,Medium,PlusLost,20,750,13351,700,825,790,783,7,36585,0.863,225060,209,19,15,9,0,0,run03_manager-ENTJ_deputy-ISTJ_seed2.csv
+20261201_190404,4,店長ISTJ×副店長ENTJ,ISTJ,ENTJ,2,2,Medium,PlusLost,20,750,13351,700,825,550,550,-1,88939,0.667,171100,479,19,1,0,0,0,run04_manager-ISTJ_deputy-ENTJ_seed2.csv
+20261201_190404,5,店長ENTJ×副店長ISTJ,ENTJ,ISTJ,3,3,Medium,PlusLost,20,750,13351,700,825,800,800,8,36327,0.864,239550,260,19,11,9,0,0,run05_manager-ENTJ_deputy-ISTJ_seed3.csv
+20261201_190404,6,店長ISTJ×副店長ENTJ,ISTJ,ENTJ,3,3,Medium,PlusLost,20,750,13351,700,825,450,410,-1,199284,0.254,62850,981,19,1,0,0,0,run06_manager-ISTJ_deputy-ENTJ_seed3.csv
+20261201_190404,7,店長ENTJ×副店長ISTJ,ENTJ,ISTJ,4,4,Medium,PlusLost,20,750,13351,700,825,700,674,8,46291,0.827,208790,286,19,12,9,2,0,run07_manager-ENTJ_deputy-ISTJ_seed4.csv
+20261201_190404,8,店長ISTJ×副店長ENTJ,ISTJ,ENTJ,4,4,Medium,PlusLost,20,750,13351,700,825,400,402,-1,194729,0.271,67580,970,19,3,2,0,0,run08_manager-ISTJ_deputy-ENTJ_seed4.csv
+20261201_190404,9,店長ENTJ×副店長ISTJ,ENTJ,ISTJ,5,5,Medium,PlusLost,20,750,13351,700,825,700,710,6,31247,0.883,224190,260,19,12,9,1,0,run09_manager-ENTJ_deputy-ISTJ_seed5.csv
+20261201_190404,10,店長ISTJ×副店長ENTJ,ISTJ,ENTJ,5,5,Medium,PlusLost,20,750,13351,700,825,500,500,-1,138101,0.483,123100,772,19,4,3,0,0,run10_manager-ISTJ_deputy-ENTJ_seed5.csv
