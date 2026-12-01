@@ -4,6 +4,7 @@
 
 ![実験結果画面（店長ENTJ × 副店長ISTJ）](docs/images/result_run09_manager-ENTJ_seed5.png)
 
+![3Dカフェの営業と朝のミーティング](docs/images/cafe_demo.gif)
 
 ## 概要
 
